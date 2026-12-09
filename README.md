@@ -54,33 +54,27 @@ Key points:
 
 
 <img width="1200" height="1600" alt="LED" src="https://github.com/user-attachments/assets/63eb3148-1b18-48c6-9fc4-655e38172f32" />
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/c8f54736-defd-42cc-8915-7cca2a1505af" />
 
 ---
-
-## TABULATION LED Characteristics (850 nm)
-
-| Forward Voltage \(V_f\) (V) | Forward Current \(I_f\) (mA) |
-|-----------------------------|------------------------------|
-|                             |                              |
-|                             |                              |
-|                             |                              |
-
-<img width="1200" height="1600" alt="Laser" src="https://github.com/user-attachments/assets/2c3bfdae-b491-4496-8090-f404c79241db" />
 
 ## TABULATION LASER Characteristics (1310 nm)
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/1a5a8df1-ff01-474c-9bdf-bf30dd3c2414" />
 
-| Forward Voltage \(V_f\) (V) | Forward Current \(I_f\) (mA) |
-|-----------------------------|------------------------------|
-|                             |                              |
-|                             |                              |
-|                             |                              |
----
+
+## TABULATION LED Characteristics (850 nm) 
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/7a9be5f3-0751-4f5a-a61d-b65975ede172" />
+
+
 
 ## MODEL GRAPH
-*(Insert IV characteristics graph and optical power plots here)*
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/04c340ab-1348-4049-a937-1433cf1a70b0" />
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/490c5c89-b4f0-4720-a54c-8624acbc176d" />
 
----
+# Result 
+The VI characteristics of the fiber optic LED and LASER were studied.
+
 
 ## RESULT
-- The VI characteristics of the fiber optic LED and LASER were studied.  
+The VI characteristics of the fiber optic LED and LASER were studied.  
 
