@@ -75,6 +75,3 @@ Key points:
 The VI characteristics of the fiber optic LED and LASER were studied.
 
 
-## RESULT
-The VI characteristics of the fiber optic LED and LASER were studied.  
-
